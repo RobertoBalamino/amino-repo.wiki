@@ -1,9 +1,12 @@
 # important commands
+To push:  
+git status  
+git add .  
+git commit -m '<message>'  
+git push -u origin master  
 
-git status
-git add .
-git commit -m '<message>'
-git push -u origin master
+To pull:  
+git pull
 
 ## and also
 git log
