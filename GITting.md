@@ -8,6 +8,10 @@ git push -u origin master
 To pull:  
 git pull
 
+You want to nuke commit C and never see it again. You do this:  
+git reset --hard HEAD~1
+
+
 ## and also
 git log
 :q to exit the log
