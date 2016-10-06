@@ -12,3 +12,7 @@ uld not contain the STATIC_ROOT setting
 # Style
 
 the colors of pygal default style are nice (surtout les dernières: orange etc)
+
+# Static file handling
+http://stackoverflow.com/questions/5836674/why-does-debug-false-setting-make-my-django-static-files-access-fail
+https://www.pythonanywhere.com/forums/topic/76/
