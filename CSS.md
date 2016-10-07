@@ -14,5 +14,13 @@ uld not contain the STATIC_ROOT setting
 the colors of pygal default style are nice (surtout les dernières: orange etc)
 
 # Static file handling
-http://stackoverflow.com/questions/5836674/why-does-debug-false-setting-make-my-django-static-files-access-fail
+http://stackoverflow.com/questions/5836674/why-does-debug-false-setting-make-my-django-static-files-access-fail  
 https://www.pythonanywhere.com/forums/topic/76/
+
+https://github.com/kennethreitz/dj-static
+
+python manage.py collectstatic
+
+Finally, we just need to follow this:
+https://help.pythonanywhere.com/pages/DjangoStaticFiles
+with STATIC_ROOT = "/home/tetramino/aminoProject/assets"
